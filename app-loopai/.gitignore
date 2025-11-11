@@ -1,0 +1,76 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+.out/
+.next/
+.vite/
+.cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.production
+.env.test
+.env.development
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Test / coverage
+coverage/
+.vitest/
+*.lcov
+
+# Misc
+*.local
+*.log.*
+npm-debug.* 
+yarn-debug.* 
+yarn-error.log
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Package manager lockfiles (optional: keep if you want reproducible installs)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Temporary artifacts
+*.tmp
+*.temp
+
+# Storybook / storybook build
+storybook-static/
+
+# Docker
+.Dockerfile.swp
+docker-compose.override.yml
+
+# Secrets/keys (if you use any local key files)
+*.pem
+*.key
+
+/generated/prisma
